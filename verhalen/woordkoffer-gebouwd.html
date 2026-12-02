@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Waarom we Woordkoffer bouwden · Wij gaan op reis en nemen mee</title>
+  <meta name="description" content="Hoe een gewone flashcard-app voor onze eigen reizen ontstond, en hoe je hem gebruikt.">
+  <meta name="theme-color" content="#0047ab">
+  <link rel="icon" href="../icons/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../icons/logo-180.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html"><img src="../icons/logo.svg" alt="" width="34" height="34"><span>Wij gaan op reis<br>en nemen mee</span></a>
+      <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+        <svg class="bars" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="x" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <nav class="nav" id="nav" aria-label="Hoofdmenu">
+        <a href="../index.html">Home</a>
+        <a href="index.html" aria-current="page">Verhalen</a>
+        <a class="cta" href="https://woordkoffer.wijgaanopreisennemenmee.nl">Woordkoffer</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap article">
+    <h1>Waarom we Woordkoffer bouwden</h1>
+    <p class="meta">December 2026</p>
+
+    <!-- CONCEPT: pas de tekst aan zoals jij het zou vertellen -->
+    <p>We volgen zelf Spaanse les en oefenen de woorden ook samen in de auto. Daarvoor zocht ik een goede flashcard-app, maar ik vond er geen die deed wat we wilden. De meeste apps waren betaald, en ze waren er voor Android of voor Apple, niet voor allebei. Wij hebben allebei een ander merk telefoon.</p>
+
+    <p>Dus bouwde ik er zelf een, die op zowel Android als iPhone werkt, zonder abonnement. De naam komt van het oude spelletje "Ik ga op reis en ik neem mee". Daarna heb ik hem uitgebreid met andere talen, zodat hij ook bruikbaar is voor de volgende reis.</p>
+
+    <h2>Wat hij doet</h2>
+    <p>Woordkoffer laat je woorden zien op het juiste moment: wat je nog niet kent komt vaker terug, wat je goed kent steeds minder vaak. Elke ronde bestaat uit maximaal 20 woorden, zodat je het kunt doen terwijl je op de bus wacht. Je kunt de woorden laten voorlezen, ook in de auto.</p>
+
+    <h2>Voor welke talen</h2>
+    <p>Er zitten kant-en-klare lijsten in voor Spaans en Zweeds, en een reislijst voor Papiaments, de taal van Curaçao en Bonaire. De Papiamentse woorden zijn nog niet nagekeken door een moedertaalspreker, dus controleer ze ter plekke.</p>
+
+    <h2>Privacy</h2>
+    <p>Je hoeft geen account aan te maken. Je voortgang blijft op je eigen telefoon staan, in je browser. We tellen alleen anoniem hoe vaak schermen worden geopend, zodat we weten wat we beter kunnen maken.</p>
+
+    <p><a class="btn" href="https://woordkoffer.wijgaanopreisennemenmee.nl">Probeer Woordkoffer</a></p>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Wij gaan op reis en nemen mee · <a href="https://woordkoffer.wijgaanopreisennemenmee.nl">Woordkoffer</a></p>
+    </div>
+  </footer>
+
+  <script>
+    var btn = document.getElementById('menu-btn'), nav = document.getElementById('nav');
+    btn.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  </script>
+</body>
+</html>

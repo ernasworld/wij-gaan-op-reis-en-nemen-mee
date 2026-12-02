@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verhalen · Wij gaan op reis en nemen mee</title>
+  <meta name="description" content="Verhalen over reizen en over de Woordkoffer-app.">
+  <meta name="theme-color" content="#0047ab">
+  <link rel="icon" href="../icons/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../icons/logo-180.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html"><img src="../icons/logo.svg" alt="" width="34" height="34"><span>Wij gaan op reis<br>en nemen mee</span></a>
+      <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+        <svg class="bars" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="x" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <nav class="nav" id="nav" aria-label="Hoofdmenu">
+        <a href="../index.html">Home</a>
+        <a href="index.html" aria-current="page">Verhalen</a>
+        <a class="cta" href="https://woordkoffer.wijgaanopreisennemenmee.nl">Woordkoffer</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Verhalen</h1>
+    <p class="lead">Het nieuwste staat bovenaan.</p>
+
+    <div class="cards">
+    <a class="card" href="woordkoffer-gebouwd.html">
+      <span class="tag">Woordkoffer</span>
+      <h2>Waarom we Woordkoffer bouwden</h2>
+      <p>Hoe een gewone flashcard-app voor onze eigen reizen ontstond.</p>
+    </a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Wij gaan op reis en nemen mee · <a href="https://woordkoffer.wijgaanopreisennemenmee.nl">Woordkoffer</a></p>
+    </div>
+  </footer>
+
+  <script>
+    var btn = document.getElementById('menu-btn'), nav = document.getElementById('nav');
+    btn.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  </script>
+</body>
+</html>
